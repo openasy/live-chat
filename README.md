@@ -226,6 +226,8 @@ Open the link from the log once to create the owner account; there is no default
 | `LIVE_CHAT_TRUST_PROXY` | `false` | `true` behind a TLS proxy: rate limits use `X-Forwarded-For` |
 | the variables the file names | | The Helpdesk key, the Analytics and CRM tokens |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `LIVE_CHAT_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `LIVE_CHAT_DB` | `/data/live-chat.db` | SQLite file (WAL), on the `/data` volume: chats, lines, files and the event log |
 | `LIVE_CHAT_METRICS_PORT` | | Serve `/metrics` on this port only (ADR 0026) |

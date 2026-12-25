@@ -12,6 +12,8 @@
     "members": "Üyeler",
     "signIn": "Giriş",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap"
   },
   "auth": {
@@ -23,6 +25,10 @@
     "signinDetail": "Nasıl giriş yapılacağı: parolalar ve OIDC ile kimlik sağlayıcıları. Identity'nin gönderdiği gruplar ekipleri belirler.",
     "tokens": "API anahtarları",
     "tokensDetail": "Betikler ve diğer ürünler için anahtarlar; her birinin tek bir rolü ve bir bitiş tarihi vardır.",
+    "audit-log": "Denetim kaydı",
+    "audit-logDetail": "Kim ne yaptı ve ne reddedildi.",
+    "backups": "Yedekler",
+    "backupsDetail": "Bu ürünün veritabanı kopyaları ve geri yükleme.",
     "adminsOnly": "Bunu yalnızca yöneticiler görür",
     "askAnAdmin": "Bu Live Chat'in bir yöneticisine sorun.",
     "signOut": "Çıkış yap"
